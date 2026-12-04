@@ -48,4 +48,4 @@
 .drt-journey:has([value="1"]:checked) [data-drt-stage="1"],
 .drt-journey:has([value="2"]:checked) [data-drt-stage="2"],
 .drt-journey:has([value="3"]:checked) [data-drt-stage="3"] { display:block; }
-.drt-prototype { width:100%; height:clamp(440px,75vh,760px); border:1px solid var(--line); border-radius:12px; }
+.project-prototype { width:100%; height:clamp(440px,75vh,760px); border:1px solid var(--line); border-radius:12px; }
