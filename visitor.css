@@ -19,8 +19,7 @@
 .photo-lightbox:has([data-photo-response] form) img { max-height:44dvh; }
 .visitor-entry { margin-block:1rem; }
 
-.plant-story { max-width: 820px; }
-.plant-story > p { max-width: 65ch; }
+.plant-story { max-width: min(820px, 65ch); }
 .plant-story .plant-opening img { max-height: 480px; }
 .plant-story h3, .plant-comparison legend { font-size: clamp(1.35rem, 2.3vw, 2rem); line-height: 1.2; }
 .plant-comparison label { cursor: pointer; }

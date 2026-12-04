@@ -2160,8 +2160,8 @@ body.night-mode .project-card p {
 }
 
 .project-detail-body {
-  max-width: 1080px;
-  margin-left: 76px;
+  max-width: 820px;
+  margin-inline: auto;
 }
 
 .project-detail-body h3,
@@ -2426,9 +2426,6 @@ body.night-mode .social-link {
     grid-column: 1;
   }
 
-  .project-detail-body {
-    margin-left: 0;
-  }
 
   .project-detail-opening-video {
     margin-left: 0;
@@ -3724,5 +3721,30 @@ body.night-mode .project-card .project-new-label {
 @media (prefers-reduced-motion: reduce) {
   .home-spotlight-card {
     animation: none;
+  }
+}
+
+
+/* Keep the reading column on the same axis as the wider project media. */
+.project-detail:not(.factory-project) {
+  max-width: 1080px;
+  margin-inline: auto;
+  text-align: left;
+}
+.project-detail .project-detail-opening-video,
+.project-detail .portfolio-video-link {
+  margin-inline: auto;
+}
+.project-detail .portfolio-video-link { max-width: 960px; }
+@media (min-width: 1200px) {
+  .project-detail-header {
+    display: block;
+    position: relative;
+    max-width: 820px;
+    margin-inline: auto;
+  }
+  .project-detail-header > .project-number {
+    position: absolute;
+    right: calc(100% + 24px);
   }
 }
