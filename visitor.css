@@ -1,0 +1,51 @@
+.visit-dialog, [data-photo-response], .visitor-entry, [data-visit=pine] { font: inherit; }
+.visit-dialog { width:min(480px,92vw); max-height:85dvh; box-sizing:border-box; padding:clamp(18px,4vw,32px); color:#243229; background:#faf9f4; border:1px solid #aeb6aa; border-radius:16px; overflow:auto; }
+.visit-dialog::backdrop { background:rgb(14 24 19 / .67); }
+.visit-dialog h2 { margin:1rem 0; font:normal clamp(24px,4vw,36px) Georgia,serif; }
+.visit-dialog img,.visit-dialog canvas { display:block; width:100%; height:auto; margin:12px 0; border-radius:6px; }
+.visit-dialog img { max-height:32vh; object-fit:contain; }
+.visit-dialog button,.visitor-entry,[data-photo-response] button,[data-visit=pine] { cursor:pointer; padding:.5em .85em; margin:3px; border:1px solid currentColor; border-radius:18px; color:inherit; background:transparent; font:inherit; }
+.visit-dialog button:disabled,[data-photo-response] button:disabled { opacity:.6; cursor:default; }
+.visit-dialog button[aria-pressed=true],[data-photo-response] button[aria-pressed=true] { color:white; background:#395c45; }
+.visit-dialog form,[data-photo-response] form { display:grid; gap:8px; margin-top:12px; }
+.visit-dialog textarea,.visit-dialog input:not([type=checkbox]),[data-photo-response] textarea { display:block; box-sizing:border-box; width:100%; font:inherit; padding:6px; }
+.visit-dialog label,[data-photo-response] label { display:block; font-size:.9rem; }
+.photo-lightbox { overflow:auto; align-content:start; }
+.photo-lightbox .visit-picture { position:relative; width:fit-content; max-width:100%; }
+.visit-picture img { display:block; width:auto; height:auto; max-width:100%; }
+.visit-dot { position:absolute; transform:translate(-50%,-50%); width:12px; height:12px; border-radius:50%; border:2px solid white; background:#cd593c; pointer-events:none; }
+[data-photo-response] { max-width:min(480px,100%); text-align:center; }
+[data-photo-response]:empty { display:none; }
+.photo-lightbox:has([data-photo-response] form) img { max-height:44dvh; }
+.visitor-entry { margin-block:1rem; }
+
+.plant-story { max-width: 820px; }
+.plant-story > p { max-width: 65ch; }
+.plant-story .plant-opening img { max-height: 480px; }
+.plant-story h3, .plant-comparison legend { font-size: clamp(1.35rem, 2.3vw, 2rem); line-height: 1.2; }
+.plant-comparison label { cursor: pointer; }
+.plant-comparison { min-width: 0; margin: 2.5rem 0; padding: 1rem 1.25rem; border: 1px solid var(--line); border-radius: 12px; }
+.plant-comparison label { display: inline-flex; align-items: center; gap: .45rem; padding: .6rem .8rem .6rem 0; }
+.plant-reading { border-top: 1px solid var(--line); margin-top: .5rem; padding-top: .6rem; }
+.plant-reading strong { display: block; color: var(--ink); }
+.plant-comparison:has(input[value=first]:checked) [data-version=revised],
+.plant-comparison:has(input[value=revised]:checked) [data-version=first] { display: none; }
+
+.plant-build-pair { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:20px; margin:1.5rem 0; }
+.plant-build-pair figure { margin:0; }
+.plant-build-pair img { display:block; width:100%; height:auto; }
+.plant-build-pair figcaption { margin-top:.6rem; color:var(--muted); line-height:1.5; }
+
+.drt-story details { border-bottom:1px solid var(--line); padding-block:1rem; }
+.drt-story summary { cursor:pointer; font-weight:600; }
+.drt-story details[open] summary { margin-bottom:1rem; }
+.drt-story figcaption { padding-block:.6rem; color:var(--muted); }
+.drt-journey { min-width:0; margin:1rem 0; padding:1rem; border:1px solid var(--line); }
+.drt-journey label { display:inline-block; padding:.65rem; cursor:pointer; }
+.drt-journey figure { margin:1rem 0 0; }
+.drt-journey:has(input:checked) [data-drt-stage] { display:none; }
+.drt-journey:has([value="0"]:checked) [data-drt-stage="0"],
+.drt-journey:has([value="1"]:checked) [data-drt-stage="1"],
+.drt-journey:has([value="2"]:checked) [data-drt-stage="2"],
+.drt-journey:has([value="3"]:checked) [data-drt-stage="3"] { display:block; }
+.drt-prototype { width:100%; height:clamp(440px,75vh,760px); border:1px solid var(--line); border-radius:12px; }

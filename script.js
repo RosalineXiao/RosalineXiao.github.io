@@ -196,7 +196,7 @@ function syncHeaderState() {
 
 function applyFilter(filter) {
   projectCards.forEach((card) => {
-    const isVisible = filter === "all" || card.dataset.category === filter;
+    const isVisible = filter === "all" ? !card.hasAttribute("data-featured-above") : card.dataset.category === filter;
     card.classList.toggle("hidden", !isVisible);
   });
 
@@ -329,6 +329,7 @@ function openPhotoLightbox(button) {
   if (!photoLightbox || !photoLightboxImage) return;
 
   lastPhotoTrigger = button;
+  photoLightbox.dispatchEvent(new CustomEvent("photo-open", { detail: button.dataset.lightboxSrc }));
   photoLightboxImage.src = button.dataset.lightboxSrc;
   photoLightboxImage.alt = button.dataset.lightboxAlt || "Large photography preview";
   photoLightbox.hidden = false;
@@ -649,6 +650,8 @@ function finishPineconeMotion(closed) {
   document.body.classList.toggle("night-mode", closed);
   document.body.classList.remove("pinecone-dimming");
   pineconeAnimating = false;
+  const invitation = pineconeStation?.querySelector("[data-visit=pine]");
+  if (closed && invitation) invitation.hidden = false;
 }
 
 function waterPinecone() {

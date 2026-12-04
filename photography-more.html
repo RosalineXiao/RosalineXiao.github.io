@@ -9,6 +9,7 @@
     />
     <title>Photography & More Than Design | Xiangyu Xiao</title>
     <link rel="stylesheet" href="styles.css?v=page-hero-unified1" />
+  <link rel="stylesheet" href="visitor.css" />
   </head>
   <body>
     <header class="site-header" data-header>
@@ -651,6 +652,7 @@
             </div>
           </article>
         </div>
+        <button class="visitor-entry" data-visit="postcard">Make a postcard</button>
       </section>
     </main>
 
@@ -665,7 +667,8 @@
       <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close large image">
         Close
       </button>
-      <img data-lightbox-image alt="" draggable="false" />
+      <div class="visit-picture"><img data-lightbox-image alt="" draggable="false" /><i class="visit-dot" hidden></i></div>
+      <div data-photo-response></div>
       <p>Preview only. Display copies are shown without download links.</p>
     </div>
 
@@ -674,5 +677,6 @@
       <a href="mailto:rosalinexiao520@gmail.com">rosalinexiao520@gmail.com</a>
     </footer>
     <script src="script.js"></script>
+  <script src="visitor.js"></script>
   </body>
 </html>

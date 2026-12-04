@@ -9,6 +9,7 @@
     />
     <title>Xiangyu Xiao | Engineering, HCI and Product Design</title>
     <link rel="stylesheet" href="styles.css?v=home-factory-preview1" />
+  <link rel="stylesheet" href="visitor.css" />
   </head>
   <body class="home">
     <header class="site-header" data-header>
@@ -18,6 +19,7 @@
         </span>
       </a>
       <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html" aria-current="page">Home</a>
         <a href="about.html">About</a>
         <a href="projects.html">Projects</a>
         <a href="publications-activities.html">Publications & Activities</a>
@@ -64,6 +66,7 @@
           <aside class="pinecone-bubble" data-pinecone-bubble aria-live="polite">
             <p data-pinecone-copy>Hi, I'm a little pinecone. Give me some water and watch what happens.</p>
             <a href="https://www.cambridge.org/core/journals/biotechnology-design/article/pinecone-afterlife-exploring-the-potential-of-pinecones-as-augmented-hygromorphic-natural-sensors/ACB03106EFB978524B22A7C934F39022" target="_blank" rel="noopener noreferrer">Meet Pinecone Afterlife ↗</a>
+          <button type="button" data-visit="pine" hidden>Pick a mood, get a photo</button>
           </aside>
           <button class="ar-toggle" type="button" data-ar-toggle aria-label="Open gesture interaction mode" data-tooltip="Gesture interaction">
             <svg viewBox="0 0 32 32" aria-hidden="true">
@@ -145,7 +148,7 @@
           <h2 id="project-showcase-title">Projects in view.</h2>
         </div>
         <div class="project-card-grid">
-          <a class="project-card project-card-factory" href="projects.html#ev-battery-factory" data-category="metaverse">
+          <a class="project-card project-card-factory hidden" href="projects.html#ev-battery-factory" data-category="metaverse" data-featured-above>
             <img src="assets/portfolio/ev-battery-factory/images/factory-unity-cover.png" alt="Unity VR view of an EV battery factory assembly line, with controller hands and machine status indicators" loading="lazy" decoding="async" />
             <span class="project-card-category">Industrial Metaverse <small class="project-new-label">NEW</small></span>
             <h3>From simulation to an explorable factory</h3>
@@ -228,6 +231,7 @@
       <p class="footer-copyright">Copyright © 2026 https://rosalinexiao.github.io/. All rights reserved.</p>
     </footer>
 
-    <script src="script.js?v=home-factory-preview1"></script>
+    <script src="script.js?v=home-navigation2"></script>
+  <script src="visitor.js"></script>
   </body>
 </html>
